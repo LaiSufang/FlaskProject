@@ -1,2 +1,11 @@
 __pycache__/
 env
+.venv/
+venv/
+flaskVE/
+*.pyc
+*.pyo
+*.pyd
+*.db
+.DS_Store
+.vscode/
